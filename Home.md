@@ -16,8 +16,10 @@ AWMS is software, intended for a functional and utilized company workflow. It in
     
 ## Employee
 *   Employees have a unique system page, containing all the key information they need, and have in the system, so that it allows for an easier access if needed. Additionally, it contains all personal company-related documents at their disposal.
-    
-# Salary
+   
+### The system offers easy extensibility because of its modular structure. On top of the base modules provided, an additional 'Slaary' page is prersented as an _optional_ module
+ 
+## Salary
 *   If the company philosophy would allow it, the employees are able to estimate their monthly salary by the provided algorithm. It works on the basis of calculating their monthly completed tasks, as well as the solid stable they get paid by the hour.
   
 .  
